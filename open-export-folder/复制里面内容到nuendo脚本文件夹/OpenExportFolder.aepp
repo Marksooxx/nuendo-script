@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AudioExportPostProcess>
+	<Description>
+		<us>Open Export Folder</us>
+		<zh>打开导出文件夹</zh>
+	</Description>
+	<Icon></Icon>
+	<Executable>
+		<Name>Open Export Folder</Name>
+		<Version>1.0</Version>
+		<Path>C:\ProgramData\Steinberg\Audio Export Post Process Scripts\OpenExportFolder.exe</Path>
+		<Argument>$PATH</Argument>
+	</Executable>
+	<RunOnce>true</RunOnce>
+	<WaitDone>false</WaitDone>
+</AudioExportPostProcess>
